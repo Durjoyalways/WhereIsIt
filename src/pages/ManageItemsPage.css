@@ -1,0 +1,98 @@
+/* src/pages/ManageItemsPage.css */
+
+/* Container and Page Title */
+.manage-items-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* No items text */
+.no-items {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+}
+
+/* Table Wrapper for responsiveness */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+  background: linear-gradient(90deg, #6a11cb, #2575fc); /* Gradient header */
+  color: #fff;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+  transition: background 0.3s;
+}
+
+tbody tr:hover {
+  background-color: #f2f2f2;
+}
+
+/* Buttons */
+.actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  margin-right: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.edit-btn {
+  background-color: #4caf50;
+}
+
+.edit-btn:hover {
+  background-color: #45a049;
+}
+
+.delete-btn {
+  background-color: #f44336;
+}
+
+.delete-btn:hover {
+  background-color: #da190b;
+}
+
+/* Responsive font and spacing */
+@media (max-width: 768px) {
+  th, td {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+  }
+}
